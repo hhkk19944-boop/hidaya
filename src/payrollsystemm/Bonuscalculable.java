@@ -9,6 +9,8 @@ package payrollsystemm;
  *
  * @author DELL
  */
+حساب المكافاة
+
 public interface Bonuscalculable {
   double calculatebonus(double perfomancescore);     
 }
