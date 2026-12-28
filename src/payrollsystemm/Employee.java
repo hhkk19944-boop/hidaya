@@ -35,12 +35,14 @@ public abstract class Employee implements Taxable,Comparable<Employee>,Bonuscalc
     public LocalDate getJoindate() {
         return joindate;
     }
+     دال مجردة لحساب صافي المراتب
     public abstract double calculatenetsalary();
-
+حساب الضريبة
     @Override
     public double calculatetax() {
          return calculatenetsalary()*TAX_RATE;
     }
+دالة  تستخدم ترتيب تنازلي صافي مرتب
 
     @Override
     public int compareTo(Employee other) {
