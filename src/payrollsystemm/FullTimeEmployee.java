@@ -11,6 +11,7 @@ import java.time.LocalDate;
  *
  * @author DELL
  */
+الموظف
 public class FullTimeEmployee extends Employee{
    private  double  allowance;
 
