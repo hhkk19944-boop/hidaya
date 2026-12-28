@@ -11,6 +11,7 @@ import java.time.LocalDate;
  *
  * @author DELL
  */
+موظف متقاعد
 public class Contractoremployee extends Employee{
       private int hourlyrate;
     private int hoursworked;
