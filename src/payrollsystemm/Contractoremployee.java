@@ -30,7 +30,8 @@ public class Contractoremployee extends Employee{
     @Override
     public double calculatebonus(double perfomancescore) {
       if(perfomancescore>4.0){
-                return basesalary+500;
+                return basesalary+500;مكافاة
+            
             }
             return 0;
     }
